@@ -1,6 +1,6 @@
 ### Central trader (buying and selling)
 
-### food
+### Food
 * Drinking
 # Food
 
