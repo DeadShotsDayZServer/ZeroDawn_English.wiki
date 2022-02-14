@@ -28,7 +28,7 @@
 * Raid hours 
 `Friday 17 o`clock till Sunday 21 o`clock`
 * [Modlist](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/ModListe-Banov)
-* [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Regeln-Banov)
+* [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Rules-Banov)
 * [Crafting](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Crafting)
 * [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Autos-Banov) 
 * [MMG Military Gear](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/MMG-Military-Gear)
