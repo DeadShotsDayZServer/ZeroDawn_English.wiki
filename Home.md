@@ -8,7 +8,7 @@
 `Slots: 60`
 `restart: 06:00 - 10:00 - 14:00 - 18:00 - 22:00 - 02:00`
 * [Modlist](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/ModList)
-* [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Regeln)
+* [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Rules)
 * [Manufacture](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Herstellung)
 * [SimpleBase](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/SimpleBase)
 * [Missions](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Missionen)
