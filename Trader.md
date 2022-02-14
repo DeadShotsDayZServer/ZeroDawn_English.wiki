@@ -21,7 +21,7 @@
 ### Military equipment
 * different camouflages 
 
-### base construction
+### Base Building
 * storerooms
 * tools
 * materials
