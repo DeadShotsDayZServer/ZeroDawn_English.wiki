@@ -11,7 +11,7 @@
 * [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Rules)
 * [Crafting](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Crafting)
 * [SimpleBase](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/SimpleBase)
-* [Missions](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Missionen)
+* [Missions](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Missions)
 * [Level system](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Levelsystem)
 * [Trader](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Händler)
 * [MMG Military Gear](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/MMG-Klamotten)
