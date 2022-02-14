@@ -16,7 +16,7 @@
 * [Trader](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Trader)
 * [MMG Military Gear](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/MMG-Military-Gear)
 * [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Cars)
-* [Dogs](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Hunde)
+* [Dogs](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Dogs)
 * [Zones](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Zonen)
 * [own items](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Eigene-Gegenstände)
 * [current bugs](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/aktuelle-Fehler)
