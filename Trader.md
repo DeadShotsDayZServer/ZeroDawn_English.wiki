@@ -74,4 +74,4 @@ Owns weapons with special camouflages, colors and finishes that can NOT be found
 * bayonets
 * scopes
 * [Weapon Prices](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Collector-Weapons)
-* [list of trailers](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Waffenanhänger) in progress
+* [list of Charmes](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Weapon-Charmes) in progress
