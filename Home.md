@@ -33,7 +33,7 @@
 * [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Autos-Banov) 
 * [MMG Military Gear](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/MMG-Military-Gear)
 * [Storages](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Storages)
-* [Dynamic Zones](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/dynamische-Zonen-Banov)
+* [Dynamic Zones](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/dynamic-Zones-Banov)
 
 ***
 
