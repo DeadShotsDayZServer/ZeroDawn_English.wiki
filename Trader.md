@@ -53,7 +53,7 @@
 * Ammunition
 * Telescopes
 * Silencers
-* [Weapon prices](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Schwarzmarktwaffen)
+* [Weapon prices](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Blackmarket-Weapons)
 
 ### Black market ray trader (buying and selling)
 ### NBC clothing (available from rank 6)
