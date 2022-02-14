@@ -30,7 +30,7 @@
 * [Modlist](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/ModList-Banov)
 * [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Rules-Banov)
 * [Crafting](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Crafting)
-* [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Autos-Banov) 
+* [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Cars-Banov) 
 * [MMG Military Gear](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/MMG-Military-Gear)
 * [Storages](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Storages)
 * [Dynamic Zones](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/dynamic-Zones-Banov)
