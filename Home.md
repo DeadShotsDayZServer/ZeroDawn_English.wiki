@@ -18,8 +18,8 @@
 * [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Cars)
 * [Dogs](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Dogs)
 * [Zones](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Zones)
-* [custom Items](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/custom-Items)
-* [current bugs](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/current-bugs)
+* [Custom Items](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/custom-Items)
+* [Current Bugs](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/current-bugs)
 ***
 # Banov Enhanced
 `IP: 136.243.42.254:2402`
