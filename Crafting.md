@@ -20,7 +20,7 @@
 |Ghillie Suit |=| x10 Burlap Strips | x4 Netting|
 |Ghillie Top |=| x6 Jute Strips | x3 Fishnet|
 |Plate Carrier w/ Pouches and Gun Holster |=| Plate Carriet w/ Pouches | Gun Holster|
-|Ghillie Rifle Wrap |=| x2 Burlap Stips x1 Netting|
+|Ghillie Rifle Wrap |=| x2 Burlap Stips |x1 Netting|
 |Armband |=| Raincoat | Knife|
 |Armband 2 |=| Rag | Knife|
 |Improvised Messenger Bag |=| Jute Bag | Rope|
