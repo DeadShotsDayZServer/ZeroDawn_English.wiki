@@ -10,7 +10,7 @@
 * [Modlist](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/ModList)
 * [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Rules)
 * [Crafting](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Crafting)
-* [SimpleBase](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/SimpleBase)
+* [SimpleBase](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/SimpleBase)
 * [Missions](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Missionen)
 * [Level system](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Levelsystem)
 * [Trader](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Händler)
