@@ -15,7 +15,7 @@ Co-Admin
 
 InGame Supporter
 `Ray Reddington`
-`Crumbs™️`
+`Krümeel™️`
 
 Support Hours
 `Monday - Friday [5pm - 8pm]`
