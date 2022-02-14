@@ -26,8 +26,8 @@
 `slots: 40`
 `Restart: 6:00 - 12:00 - 18:00 - 00:00`
 * Raid hours 
-`Friday 17 o`clock till Sunday 21 o`clock`
-* [Modlist](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/ModListe-Banov)
+`Friday 5 PM till Sunday 9 PM`
+* [Modlist](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/ModList-Banov)
 * [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Rules-Banov)
 * [Crafting](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Crafting)
 * [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Autos-Banov) 
