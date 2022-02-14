@@ -1,8 +1,8 @@
 ### Central trader (buying and selling)
 
-### Food
+### Eating
 * Drinking
-# Food
+* Food
 
 ### Weapons
 * Weapons
