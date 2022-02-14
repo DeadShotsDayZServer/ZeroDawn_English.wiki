@@ -18,8 +18,8 @@ InGame Supporter
 `Krümeel™️`
 
 Support Hours
-`Monday - Friday [5pm - 8pm]`
-`Saturday - Sunday [6am - 10pm]`
+`Monday - Friday [5pm - 7pm]`
+`Saturday - Sunday [10am - 9pm]`
 
 Clan Tags
 `A flag or wristband with your own picture can be ordered by ticket upon request. Cost? None. I will gladly do it for you for free`.
