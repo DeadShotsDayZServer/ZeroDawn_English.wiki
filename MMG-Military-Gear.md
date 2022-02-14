@@ -1,4 +1,4 @@
-# West
+# Vests
 **JPC VEST**
 _Protects like Vanilla PlateCarrier_
 * Mag Pouch
