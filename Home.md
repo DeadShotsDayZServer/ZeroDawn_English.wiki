@@ -18,7 +18,7 @@
 * [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Cars)
 * [Dogs](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Dogs)
 * [Zones](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Zones)
-* [own items](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Eigene-Gegenstände)
+* [custom Items](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/custom-Items)
 * [current bugs](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/aktuelle-Fehler)
 ***
 # Banov Enhanced
