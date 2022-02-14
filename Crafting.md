@@ -3,16 +3,16 @@
 |---|---|---|---|
 |Improvised Rope 1 |=| x6 rags|x6 rags|
 |Improvised Rope 2 |=| Pile of Intestines | Knife|
-|Short stick 1 |=| Long wooden stick || Knife|
+|Short stick 1 |=| Long wooden stick | Knife|
 |Short stick 2 |=| Firewood | Hatchet|
 |Board 1 |=| Woodpile | Hacksaw|
 |board 2 |=| log | hacksaw|
-|sackcloth strip |=| sackcloth bag || knife|
+|sackcloth strip |=| sackcloth bag | knife|
 ***
 # Clothes & Backpacks
 | Make | with | Item | Item |
 |---|---|---|---|
-|Storm Helmet with Visor |=| Storm Helmet | Storm Helmet Visor ||
+|Storm Helmet with Visor |=| Storm Helmet | Storm Helmet Visor |
 |Storm Vest Buttpack on Body |=| Storm Vest | Utility Buttpack|
 |Ghillie Hood |=| x2 Burlap Sticks | x1 Net|
 |Ghillie Bushrag |=| x4 Burlap Strips | x2 Netting|
@@ -21,7 +21,7 @@
 |Ghillie Top |=| x6 Jute Strips | x3 Fishnet|
 |Plate Carrier w/ Pouches and Gun Holster |=| Plate Carriet w/ Pouches | Gun Holster|
 |Ghillie Rifle Wrap |=| x2 Burlap Stips x1 Netting|
-|Armband |=| Raincoat || Knife|
+|Armband |=| Raincoat | Knife|
 |Armband 2 |=| Rag | Knife|
 |Improvised Messenger Bag |=| Jute Bag | Rope|
 |Improvised backpack |=| Improvised messenger bag | x3 wooden sticks|
@@ -52,7 +52,7 @@
 |fence kit |=| rope | x2 wooden stick|
 |flagpole kit |=| rope | x4 wooden stick|
 |wood box |=| x8 boards | x16 nails|
-|fire barrel |=| oil barrel || knife|
+|fire barrel |=| oil barrel | knife|
 ***
 # Survival recipes
 | make | with | item | item |
@@ -66,4 +66,4 @@
 Gas lamp |=| Gas canister | Gas lamp |
 |stone knife |=| small stone | small stone|
 |Small stone |=| Stone | Pickaxe|
-|fertilizer (garden lime) |=| 10% guts | 10% plant material||
+|fertilizer (garden lime) |=| 10% guts | 10% plant material|
