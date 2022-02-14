@@ -1,0 +1,25 @@
+Root server: 
+`Processor: i9-9900k`
+`Memory: 128 GB RAM `
+`Disks: 2x 1TB NVME SSD Raid`
+
+TeamSpeak:
+`ts3.deadshots.de`
+
+Owner/Developer/Admin
+`DeadShot™️`
+
+Co-Admin
+`TheDentist™️`
+`Buford Jenkins`
+
+InGame Supporter
+`Ray Reddington`
+`Crumbs™️`
+
+Support Hours
+`Monday - Friday [5pm - 8pm]`
+`Saturday - Sunday [6am - 10pm]`
+
+Clan Tags
+`A flag or wristband with your own picture can be ordered by ticket upon request. Cost? None. I will gladly do it for you for free`.
