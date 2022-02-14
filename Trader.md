@@ -10,7 +10,7 @@
 * Ammunition
 * Telescopes
 * Silencers
-* [Gun prices](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Standardwaffen)
+* [Gun prices](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Standard-Weapons)
 
 ### Clothing
 * Civilian 
