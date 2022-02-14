@@ -19,7 +19,7 @@
 * [Dogs](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Dogs)
 * [Zones](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Zones)
 * [custom Items](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/custom-Items)
-* [current bugs](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/aktuelle-Fehler)
+* [current bugs](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/current-bugs)
 ***
 # Banov Enhanced
 `IP: 136.243.42.254:2402`
@@ -29,9 +29,9 @@
 `Friday 17 o`clock till Sunday 21 o`clock`
 * [Modlist](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/ModListe-Banov)
 * [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Regeln-Banov)
-* [Making](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Herstellung)
+* [Crafting](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Crafting)
 * [Cars](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Autos-Banov) 
-* [MMG Military Gear](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/MMG-Klamotten)
+* [MMG Military Gear](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/MMG-Military-Gear)
 * [Storages](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Storages)
 * [Dynamic Zones](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/dynamische-Zonen-Banov)
 
