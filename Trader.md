@@ -73,5 +73,5 @@ Owns weapons with special camouflages, colors and finishes that can NOT be found
 * Magazines
 * bayonets
 * scopes
-* [Weapon Prices](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Sammelwaffen)
+* [Weapon Prices](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Collector-Weapons)
 * [list of trailers](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Waffenanhänger) in progress
