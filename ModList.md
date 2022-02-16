@@ -37,3 +37,4 @@
 * Day: 3:45 hours
 * Night: 15 minutes
 * Discord ingame chat: YES 
+* Tombstone: stays for 2 Hours
