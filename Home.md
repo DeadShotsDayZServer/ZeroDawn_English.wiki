@@ -7,7 +7,7 @@
 `IP: 136.243.42.254:230`
 `Slots: 60`
 `restart: 06:00 - 10:00 - 14:00 - 18:00 - 22:00 - 02:00`
-* FAQs
+* [FAQs](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/FAQ´s-ZeroDawn)
 * [Modlist](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/ModList)
 * [Rules](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Rules)
 * [Crafting](https://github.com/DeadShotsDayZServer/ZeroDawn_English/wiki/Crafting)
