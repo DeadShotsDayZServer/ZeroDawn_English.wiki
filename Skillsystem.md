@@ -37,6 +37,13 @@
 | Treat Others| +2500|
 
 ***
+
+# How can I secure my points? 
+* at the medicine trader -> Examination 
+* here you can save your DNS, all skill points (reputation, stamina, hunting) are saved
+* can be recalled afterwards at Examination 
+
+***
 ## Items from rank ... purchasable 
 
 ### Rank 2: 
