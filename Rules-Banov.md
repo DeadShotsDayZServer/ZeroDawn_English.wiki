@@ -24,6 +24,7 @@ The above rules apply, in addition:
 * Raiding a Base is allowed as soon as the flag on the mast has lowered.
 * raiding is NOT allowed when the flag is all the way up
 * Please make sure to take several proof photos yourself to avoid misunderstandings. 
+* please make sure that your flagpole can be seen from players outside of your base.
 
 ***
 
