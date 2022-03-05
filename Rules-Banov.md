@@ -21,7 +21,9 @@ The above rules apply, in addition:
 
 ***
 ## Baseraid
-* raiding a base is allowed every day from 17 o'clock - 21 o'clock 
+* Raiding a Base is allowed as soon as the flag on the mast has lowered.
+* raiding is NOT allowed when the flag is all the way up
+* Please make sure to take several proof photos yourself to avoid misunderstandings. 
 
 ***
 
